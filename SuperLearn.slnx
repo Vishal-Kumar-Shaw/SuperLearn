@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SuperLearn.API/SuperLearn.API.csproj" />
+  <Project Path="SuperLearn.Application/SuperLearn.Application.csproj" />
+  <Project Path="SuperLearn.Domain/SuperLearn.Domain.csproj" />
+  <Project Path="SuperLearn.Infrastructure/SuperLearn.Infrastructure.csproj" />
+</Solution>
